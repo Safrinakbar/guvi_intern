@@ -4,7 +4,7 @@ $(function() {
         window.location.href = 'login.html';
         return;
     }
-    // Fetch profile
+    
     $.ajax({
         url: 'profile.php',
         type: 'POST',
@@ -23,7 +23,6 @@ $(function() {
         }
     });
 
-    // Update profile
     $('#profileForm').submit(function(e) {
         e.preventDefault();
         $.ajax({
@@ -43,7 +42,7 @@ $(function() {
         });
     });
 
-    // Logout
+   
     $('#logoutBtn').click(function() {
         localStorage.removeItem('session_token');
         window.location.href = 'login.html';
